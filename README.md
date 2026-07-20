@@ -1,57 +1,89 @@
 # 📚 AI PDF to E-Course Platform
 
-An AI-powered web application that converts PDF documents into interactive learning courses using **Google Gemini AI**. Upload PDFs, generate structured courses, chat with your documents, and create quizzes—all in one platform.
+An AI-powered web application that transforms PDF documents into interactive learning experiences. Upload any PDF to generate structured courses, ask questions with an AI chatbot, and practice with automatically generated quizzes.
 
 ---
 
 ## 🚀 Features
 
 - 📄 Upload PDF documents
-- 🤖 AI Course Generation
-- 💬 AI Chat with PDF
-- 📝 AI Quiz Generator
-- 📖 Built-in PDF Viewer
-- ☁️ Supabase Cloud Storage
-- 📥 Download PDFs
+- 🤖 AI-generated course with structured chapters
+- 💬 AI chatbot to answer questions from the PDF
+- 📝 Automatic quiz generation
+- ☁️ Secure PDF storage with Supabase
+- ⚡ Fast and responsive interface
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Tech Stack
 
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
-- **Backend:** FastAPI, Python
-- **AI:** Google Gemini AI
-- **Database & Storage:** Supabase
-- **PDF Processing:** PyPDF
+| Frontend | Backend | AI | Database |
+|----------|----------|----|----------|
+| Next.js | FastAPI | Google Gemini API | Supabase |
+
+**Other Technologies**
+
+- React
+- Tailwind CSS
+- Python
+- PyPDF
+- REST API
+
+---
+
+## 📸 Screenshots
+
+### 🏠 Home Page
+
+![Home](screenshots/home.png)
+
+---
+
+### 📄 Upload PDF
+
+![Upload](screenshots/upload.png)
+
+---
+
+### 🤖 AI Course Generation
+
+![Course](screenshots/course.png)
+
+---
+
+### 💬 AI Chatbot
+
+![Chat](screenshots/chat.png)
+
+---
+
+### 📝 AI Quiz
+
+![Quiz](screenshots/quiz.png)
 
 ---
 
 ## 📂 Project Structure
 
-```
+```text
 PDF-Course-Platform
 │
 ├── frontend
 ├── backend
-└── README.md
+├── screenshots
+├── README.md
+└── ...
 ```
 
 ---
 
 ## ⚙️ Installation
 
+### Clone Repository
+
 ```bash
 git clone https://github.com/madasunandhini06-debug/pdf-course-platform.git
-
 cd pdf-course-platform
-```
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
 ```
 
 ### Backend
@@ -60,6 +92,7 @@ npm run dev
 cd backend
 
 python -m venv venv
+
 venv\Scripts\activate
 
 pip install -r requirements.txt
@@ -67,11 +100,21 @@ pip install -r requirements.txt
 python -m uvicorn main:app --reload
 ```
 
+### Frontend
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
+```
+
 ---
 
-## 🔑 Environment Variable
+## 🌐 Environment Variables
 
-Create a `.env` file:
+Create a `.env` file inside the **backend** folder.
 
 ```env
 GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
@@ -79,10 +122,23 @@ GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
 
 ---
 
-## 👨‍💻 Author
+## 📖 How It Works
+
+1. Upload a PDF document.
+2. The PDF is stored in Supabase.
+3. AI extracts the content.
+4. Generate an interactive course.
+5. Ask questions using the AI chatbot.
+6. Practice with AI-generated quizzes.
+
+---
+
+## 👩‍💻 Author
 
 **Nandhini Madasu**
 
-GitHub: https://github.com/madasunandhini06-debug
+- GitHub: https://github.com/madasunandhini06-debug
 
-⭐ Star this repository if you found it useful!
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
