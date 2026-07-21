@@ -42,12 +42,16 @@ export default function CoursePage() {
   };
 
   const generateCourse = async () => {
-    if (!course) return;
+  if (!course) return;
 
-    setGenerating(true);
+  setGenerating(true);
 
-    try {
-      const response = await fetch("https://blissful-reprieve-production-fec8.up.railway.app/generate-course", {
+  try {
+    console.log("PDF URL:", course.file_url);
+
+    const response = await fetch(
+      "https://blissful-reprieve-production-fec8.up.railway.app/generate-course",
+      {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -55,22 +59,28 @@ export default function CoursePage() {
         body: JSON.stringify({
           pdf_url: course.file_url,
         }),
-      });
-
-      const data = await response.json();
-
-      if (data.error) {
-        alert(data.error);
-      } else {
-        setAiCourse(data.course);
       }
-    } catch (err) {
-      console.error(err);
-      alert("Backend connection failed.");
+    );
+
+    console.log("Status:", response.status);
+
+    const data = await response.json();
+
+    console.log("Response:", data);
+
+    if (!response.ok) {
+      alert(JSON.stringify(data));
+      return;
     }
 
-    setGenerating(false);
-  };
+    setAiCourse(data.course);
+  } catch (err) {
+    console.error("Error:", err);
+    alert("Backend connection failed.");
+  }
+
+  setGenerating(false);
+};
 
   const askAI = async () => {
     if (!question.trim()) {
