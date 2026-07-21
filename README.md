@@ -1,69 +1,91 @@
 # 📚 AI PDF to E-Course Platform
 
-An AI-powered web application that transforms PDF documents into interactive learning experiences. Upload any PDF to generate structured courses, ask questions with an AI chatbot, and practice with automatically generated quizzes.
+An AI-powered web application that transforms PDF documents into interactive learning experiences. Upload any PDF to generate structured courses, ask questions using an AI chatbot, and practice with automatically generated quizzes.
 
 ---
 
-## 🚀 Features
+# 🚀 Live Demo
+
+### 🌐 Frontend
+https://pdf-course-platform-ten.vercel.app
+
+### ⚙️ Backend API
+https://blissful-reprieve-production-fec8.up.railway.app
+
+---
+
+# 📂 GitHub Repository
+
+https://github.com/madasunandhini06-debug/pdf-course-platform
+
+---
+
+# ✨ Features
 
 - 📄 Upload PDF documents
-- 🤖 AI-generated course with structured chapters
-- 💬 AI chatbot to answer questions from the PDF
-- 📝 Automatic quiz generation
-- ☁️ Secure PDF storage with Supabase
-- ⚡ Fast and responsive interface
+- 🤖 AI-powered course generation
+- 📚 Automatically generated chapters
+- 💬 AI Chatbot for PDF-based questions
+- 📝 AI-generated quizzes
+- ☁️ Secure PDF storage using Supabase
+- ⚡ Fast and responsive user interface
+- 📱 Fully responsive design
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠️ Tech Stack
 
-| Frontend | Backend | AI | Database |
-|----------|----------|----|----------|
-| Next.js | FastAPI | Google Gemini API | Supabase |
-
-**Other Technologies**
-
+## Frontend
+- Next.js
 - React
 - Tailwind CSS
+- TypeScript
+
+## Backend
+- FastAPI
 - Python
-- PyPDF
-- REST API
+
+## AI
+- Google Gemini API
+
+## Database & Storage
+- Supabase
 
 ---
 
-## 📸 Screenshots
+# 📸 Screenshots
 
-### 🏠 Home Page
+## 🏠 Home Page
 
 ![Home](screenshots/home.png)
 
 ---
 
-### 📄 Upload PDF
+## 📄 Upload PDF
 
 ![Upload](screenshots/upload.png)
 
 ---
 
-### 🤖 AI Course Generation
+## 🤖 AI Course Generation
 
 ![Course](screenshots/course.png)
 
 ---
 
-### 💬 AI Chatbot
+## 💬 AI Chatbot
 
-![Chat](screenshots/chat.png)
+![Chatbot](screenshots/chatbot.png)
 
 ---
 
-### 📝 AI Quiz
+## 📝 AI Quiz
 
 ![Quiz](screenshots/quiz.png)
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```text
 PDF-Course-Platform
@@ -72,21 +94,22 @@ PDF-Course-Platform
 ├── backend
 ├── screenshots
 ├── README.md
-└── ...
+└── LICENSE
 ```
 
 ---
 
-## ⚙️ Installation
+# ⚙️ Installation
 
-### Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/madasunandhini06-debug/pdf-course-platform.git
+
 cd pdf-course-platform
 ```
 
-### Backend
+## Backend Setup
 
 ```bash
 cd backend
@@ -97,10 +120,10 @@ venv\Scripts\activate
 
 pip install -r requirements.txt
 
-python -m uvicorn main:app --reload
+uvicorn main:app --reload
 ```
 
-### Frontend
+## Frontend Setup
 
 ```bash
 cd frontend
@@ -112,7 +135,7 @@ npm run dev
 
 ---
 
-## 🌐 Environment Variables
+# 🌐 Environment Variables
 
 Create a `.env` file inside the **backend** folder.
 
@@ -122,23 +145,57 @@ GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
 
 ---
 
-## 📖 How It Works
+# 📖 Workflow
 
 1. Upload a PDF document.
-2. The PDF is stored in Supabase.
-3. AI extracts the content.
+2. The PDF is securely stored in Supabase.
+3. AI extracts the PDF content.
 4. Generate an interactive course.
 5. Ask questions using the AI chatbot.
-6. Practice with AI-generated quizzes.
+6. Practice with automatically generated quizzes.
 
 ---
 
-## 👩‍💻 Author
+# 🚀 Deployment
+
+### Frontend
+
+Vercel
+
+https://pdf-course-platform-ten.vercel.app
+
+### Backend
+
+Railway
+
+https://blissful-reprieve-production-fec8.up.railway.app
+
+---
+
+# 👩‍💻 Author
 
 **Nandhini Madasu**
 
-- GitHub: https://github.com/madasunandhini06-debug
+GitHub:
+https://github.com/madasunandhini06-debug
 
 ---
 
-⭐ If you like this project, consider giving it a star on GitHub!
+# 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, please consider giving it a ⭐ on GitHub.
+
+---
+
+## 📬 Contact
+
+For any questions or suggestions, feel free to connect through GitHub.
+
+GitHub:
+https://github.com/madasunandhini06-debug
