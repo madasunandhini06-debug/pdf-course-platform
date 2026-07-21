@@ -24,7 +24,7 @@ https://github.com/madasunandhini06-debug/pdf-course-platform
 
 - 📄 Upload PDF documents
 - 🤖 AI-powered course generation
-- 📚 Automatically generated chapters
+- 📚 Automatically generated learning chapters
 - 💬 AI Chatbot for PDF-based questions
 - 📝 AI-generated quizzes
 - ☁️ Secure PDF storage using Supabase
@@ -36,19 +36,23 @@ https://github.com/madasunandhini06-debug/pdf-course-platform
 # 🛠️ Tech Stack
 
 ## Frontend
+
 - Next.js
 - React
 - Tailwind CSS
 - TypeScript
 
 ## Backend
+
 - FastAPI
 - Python
 
 ## AI
+
 - Google Gemini API
 
 ## Database & Storage
+
 - Supabase
 
 ---
@@ -158,17 +162,30 @@ GOOGLE_API_KEY=YOUR_GEMINI_API_KEY
 
 # 🚀 Deployment
 
-### Frontend
+## Frontend
 
-Vercel
+**Vercel**
 
 https://pdf-course-platform-ten.vercel.app
 
-### Backend
+## Backend
 
-Railway
+**Railway**
 
 https://blissful-reprieve-production-fec8.up.railway.app
+
+---
+
+# 🚀 Future Enhancements
+
+- 📱 Mobile application support
+- 🎙️ Voice-enabled AI tutor
+- 🌍 Multi-language support
+- 📊 Student learning progress tracking
+- 👤 User authentication with personalized dashboards
+- 📑 Support for multiple PDF uploads
+- 📥 Course download as PDF
+- 🏆 Certificates after course completion
 
 ---
 
@@ -187,13 +204,31 @@ This project is licensed under the MIT License.
 
 ---
 
-## ⭐ Support
+# 🙏 Acknowledgements
+
+This project was built using the following technologies and services:
+
+- Google Gemini API
+- Next.js
+- React
+- Tailwind CSS
+- FastAPI
+- Python
+- Supabase
+- Railway
+- Vercel
+
+Special thanks to the open-source community for providing excellent tools and documentation.
+
+---
+
+# ⭐ Support
 
 If you found this project helpful, please consider giving it a ⭐ on GitHub.
 
 ---
 
-## 📬 Contact
+# 📬 Contact
 
 For any questions or suggestions, feel free to connect through GitHub.
 
