@@ -47,7 +47,7 @@ export default function CoursePage() {
     setGenerating(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/generate-course", {
+      const response = await fetch("https://blissful-reprieve-production-fec8.up.railway.app/generate-course", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -81,7 +81,7 @@ export default function CoursePage() {
     setAsking(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/chat", {
+      const response = await fetch("https://blissful-reprieve-production-fec8.up.railway.app/chat", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -113,7 +113,7 @@ export default function CoursePage() {
     setGeneratingQuiz(true);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/generate-quiz", {
+      const response = await fetch("https://blissful-reprieve-production-fec8.up.railway.app/generate-quiz", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
